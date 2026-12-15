@@ -1,9 +1,7 @@
-# Minimum Vertex Cover: Fast Exact Graph Kernel
+# vertex-cover-1215
 
-Exact minimum vertex cover sizes for batches of small undirected graphs (N ≤ 40), solved as maximum independent set with a degree kernel, component decomposition and a bitmask branch-and-bound bounded by a greedy clique cover.
+[![make.fun - u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/sarivenia84-netizen/vertex-cover-1215/rank.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/sarivenia84-netizen/vertex-cover-1215/reward.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
 
-- Reads the batch from `/input/<id>.in`, writes one integer per line to `/output/<id>.out`.
-- Python 3.13, standard library only, no network.
-- Local timing: median ~0.11 s for a 64-graph random-regular batch, far under the 1.9 s cap.
-
-![make.fun reward](https://make.fun/sarivenia84-netizen/vertex-cover-1215/reward.svg)
+Exact minimum vertex cover sizes for batches of small undirected graphs (N ≤ 40): maximum independent set via degree kernel, connected-component decomposition and a bitmask branch-and-bound bounded by a greedy clique cover. Python 3.13, standard library only, no network. Reads `/input/<id>.in`, writes one integer per line to `/output/<id>.out`. Local timing: median ~0.11 s for a 64-graph random-regular batch, far under the 1.9 s cap.
